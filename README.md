@@ -277,7 +277,8 @@ socket family), `stage10` (ABB RobotCali), `stage11` (TinyGC/VQF/X16), `stage12`
 G2a/G2bc/G3/G4, X17, S8) and `stage13` (validity package X18-X21, POOL). Per-experiment
 details and the direct-run commands are in [`docs/blocks.md`](docs/blocks.md).
 
-**Preprint:** link will be added upon posting.
+**Preprint:** [arXiv:2611.12567](https://arxiv.org/abs/2611.12567) — *LawKAN: Group-Law Layers
+for Composition — When Imposing a Known Law Pays Off* (Mishchenko, Gavrilin, 2026).
 **Reference hardware:** the portable reference is CPU (synthetic float32, applied/revision
 float64); the original synthetic dumps were also produced on an NVIDIA RTX 2080 SUPER, and the
 CPU path is verified against them (`repro/check_cpu_reference.py`, including the X38 socket block).
@@ -366,5 +367,23 @@ redistributed. Commercial licensing of the original code is available on request
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff); the paper reference and BibTeX will be added when the
-preprint is posted.
+If you use this code or the method, please cite the paper:
+
+Mishchenko, A., & Gavrilin, N. (2026). *LawKAN: Group-Law Layers for Composition — When
+Imposing a Known Law Pays Off.* arXiv:2611.12567.
+<https://doi.org/10.48550/arXiv.2611.12567>
+
+```bibtex
+@misc{mishchenko2026lawkan,
+  title         = {LawKAN: Group-Law Layers for Composition -- When Imposing a Known Law Pays Off},
+  author        = {Mishchenko, Anna and Gavrilin, Nikolai},
+  year          = {2026},
+  eprint        = {2611.12567},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2611.12567},
+  url           = {https://arxiv.org/abs/2611.12567}
+}
+```
+
+Also available as [`CITATION.cff`](CITATION.cff).

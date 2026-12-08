@@ -133,4 +133,6 @@ on request.
 
 ## How should I cite it?
 
-Use `CITATION.cff`; the paper reference and BibTeX will be added when the preprint is posted.
+Mishchenko, A., & Gavrilin, N. (2026). *LawKAN: Group-Law Layers for Composition — When
+Imposing a Known Law Pays Off.* arXiv:2611.12567. <https://doi.org/10.48550/arXiv.2611.12567>
+BibTeX is in the README's Citation section and in `CITATION.cff`.
